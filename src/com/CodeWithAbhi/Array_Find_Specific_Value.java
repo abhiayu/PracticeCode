@@ -13,9 +13,8 @@ public class Array_Find_Specific_Value {
         return false;
     }
     public static void main(String[] args) {
-        int arr[] = {1234,1897,1758,1457,2021};
-        System.out.println(contains(arr,2021));
-        System.out.println(contains(arr,2134));
+        int[] arr = {1234, 1897, 1758, 1457, 2021};
+        System.out.println(contains(arr, 2134));
 
     }
 }
